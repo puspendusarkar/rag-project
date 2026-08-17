@@ -1,0 +1,28 @@
+Company Handbook: Acme Corp
+
+Founded in 2015, Acme Corp is a widget manufacturing company
+headquartered in Springfield. The company specializes in three main
+product lines: Widget A (industrial), Widget B (consumer), and Widget
+C (custom orders).
+
+Remote Work Policy
+Employees may work remotely up to 3 days per week, subject to manager
+approval. Full-remote arrangements require VP-level sign-off and are
+evaluated on a case-by-case basis.
+
+Vacation Policy
+Full-time employees accrue 15 days of paid vacation per year during
+their first three years of employment, increasing to 20 days after
+three years of tenure. Unused vacation days roll over up to a maximum
+of 5 days into the following year.
+
+Expense Reimbursement
+Employees can submit expense reports through the internal portal.
+Reimbursements are typically processed within 10 business days.
+Receipts are required for any expense over $25.
+
+Customer Support
+Acme Corp's customer support team operates Monday through Friday,
+9am to 6pm Eastern Time. Enterprise customers on the Premium support
+tier have access to 24/7 phone support with a guaranteed 1-hour
+response time.

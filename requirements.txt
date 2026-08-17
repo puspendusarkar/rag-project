@@ -1,0 +1,38 @@
+# ---------- Shared / core ----------
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+numpy>=1.26.4
+
+# ---------- Embeddings & vector store ----------
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+langchain-chroma>=0.1.4
+
+# ---------- LangChain / LangGraph ----------
+langchain>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-community>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-groq>=0.2.0
+langchain-huggingface>=0.1.0
+langgraph>=0.2.0
+
+# ---------- Document loading (PDF, DOCX, TXT, CSV, etc.) ----------
+pypdf>=4.0.0
+unstructured>=0.15.0
+python-docx>=1.1.0
+docx2txt>=0.8
+pandas>=2.0.0
+openpyxl>=3.1.0
+chardet>=5.0.0   # encoding autodetection fallback for TextLoader (.txt)
+
+# ---------- Reranking (cross-encoder) ----------
+# sentence-transformers already covers CrossEncoder — no extra package needed
+
+# ---------- Web search ----------
+tavily-python>=0.5.0
+ddgs>=9.0.0
+
+# ---------- Database search ----------
+sqlalchemy>=2.0.0
+# sqlite3 is built into Python — no install needed

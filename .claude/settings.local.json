@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(myvenv/Scripts/python.exe agentic_rag_full.py)"
+    ]
+  }
+}
